@@ -11,7 +11,7 @@ style.accent = { common.color "#e1e1e6" }
 -- search result, hotkeys for context menu and command view
 style.dim = { common.color "#525257" }
 style.divider = { common.color "#202024" } -- Line between nodes
-style.selection = { common.color "#404040" }
+style.selection = { common.color "#2C2E3E" }
 style.line_number = { common.color "#525259" }
 style.line_number2 = { common.color "#83838f" } -- With cursor
 style.line_highlight = { common.color "#252525" }
@@ -31,7 +31,7 @@ style.modified = { common.color "#1c7c9c" }
 style.syntax["normal"] = { common.color "#878787" }
 style.syntax["symbol"] = { common.color "#D4D4D4" }
 
-style.syntax["comment"] = { common.color "#40392F" } --3D362F
+style.syntax["comment"] = { common.color "#52432D" } --3D362F
 style.syntax["keyword"] = { common.color "#A680A3" }  -- local function end if case
 style.syntax["keyword2"] = { common.color "#596986" } -- self int float
 style.syntax["number"] = { common.color "#769E97" }
