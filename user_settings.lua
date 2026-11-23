@@ -3,19 +3,19 @@ return {
     ["custom_keybindings"] = {
       ["doc:create-cursor-next-line"] = {
         [1] = "ctrl+shift+down",
-        [2] = "shift+alt+;"
+        [2] = "ctrl+shift+alt+;"
       },
       ["doc:create-cursor-previous-line"] = {
         [1] = "ctrl+shift+up",
-        [2] = "shift+alt+l"
+        [2] = "ctrl+shift+alt+l"
       },
       ["doc:move-lines-down"] = {
         [1] = "ctrl+down",
-        [2] = "alt+;"
+        [2] = "ctrl+alt+;"
       },
       ["doc:move-lines-up"] = {
         [1] = "ctrl+up",
-        [2] = "alt+l"
+        [2] = "ctrl+alt+l"
       },
       ["doc:move-to-end-of-line"] = {
         [1] = "ctrl+'"
@@ -56,7 +56,8 @@ return {
       },
       ["doc:select-to-next-char"] = {
         [1] = "shift+right",
-        [2] = "shift+alt+k"
+        [2] = "shift+alt+k",
+        [3] = "ctrl+shift+alt+k"
       },
       ["doc:select-to-next-line"] = {
         [1] = "shift+down",
@@ -68,7 +69,8 @@ return {
       },
       ["doc:select-to-previous-char"] = {
         [1] = "shift+left",
-        [2] = "shift+alt+j"
+        [2] = "shift+alt+j",
+        [3] = "ctrl+shift+alt+j"
       },
       ["doc:select-to-previous-line"] = {
         [1] = "shift+up",
