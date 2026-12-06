@@ -1,9 +1,9 @@
-local style = require "core.style"
+ local style = require "core.style"
 local common = require "core.common"
 
 style.background = { common.color "#1E1E1E" }  -- Docview
-style.background2 = { common.color "#1E1E1E" } -- Treeview
-style.background3 = { common.color "#1E1E1E" } -- Command view
+style.background2 = { common.color "#1A1A1A" } -- Treeview
+style.background3 = { common.color "#0E0E0E" } -- Command view
 style.text = { common.color "#97979c" }
 style.caret = { common.color "#93DDFA" }
 style.accent = { common.color "#e1e1e6" }
@@ -18,7 +18,7 @@ style.line_highlight = { common.color "#252525" }
 style.scrollbar = { common.color "#414146" }
 style.scrollbar2 = { common.color "#4b4b52" } -- Hovered
 style.scrollbar_track = { common.color "#252529" }
-style.nagbar = { common.color "#FF0000" }
+style.nagbar = { common.color "#EE6363" }
 style.nagbar_text = { common.color "#FFFFFF" }
 style.nagbar_dim = { common.color "rgba(0, 0, 0, 0.45)" }
 style.drag_overlay = { common.color "rgba(255,255,255,0.1)" }
