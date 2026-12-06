@@ -3,7 +3,7 @@ local common = require "core.common"
 
 style.background = { common.color "#1E1E1E" }  -- Docview
 style.background2 = { common.color "#1A1A1A" } -- Treeview
-style.background3 = { common.color "#0E0E0E" } -- Command view
+style.background3 = { common.color "#21222b" } -- Command view
 style.text = { common.color "#97979c" }
 style.caret = { common.color "#93DDFA" }
 style.accent = { common.color "#e1e1e6" }
